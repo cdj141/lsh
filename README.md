@@ -74,19 +74,6 @@ Findings:
 -   Parameter tuning (bands × rows) controls precision--recall balance
 -   Effective for sparse high-dimensional data
 
-## Repository Structure
-
-minhash_lsh_similarity_search.py \# Core implementation
-lsh_similarity_search_report.pdf \# Experimental analysis
-
-## Run
-
-pip install numpy
-
-python minhash_lsh_similarity_search.py
-
-Adjust hash function count and band configuration inside the script.
-
 ## Technologies
 
 Python\
